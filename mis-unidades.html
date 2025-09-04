@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis Unidades Didácticas - Zegel IPAE 2.0</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/sidebar.css">
+    <link rel="stylesheet" href="styles/theme.css">
+    <link rel="stylesheet" href="styles/components.css">
+    <link rel="stylesheet" href="styles/mis-unidades.css">
+</head>
+<body class="light-theme">
+    <nav class="top-nav">
+        <div class="nav-left">
+            <a href="index.html" class="logo" title="Volver al inicio">
+                <i class="fas fa-graduation-cap"></i>
+                <span>Zegel IPAE</span>
+            </a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn"><i class="fas fa-bars"></i></button>
+        </div>
+        <div class="nav-center">
+            <div class="search-container">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Buscar curso..." id="searchInput">
+            </div>
+        </div>
+        <div class="nav-right">
+            <button class="theme-toggle" id="themeToggle" title="Cambiar tema">
+                <i class="fas fa-moon"></i>
+            </button>
+            <div class="notifications" id="notifications">
+                <button class="notification-btn" id="notificationBtn">
+                    <i class="fas fa-bell"></i>
+                    <span class="notification-badge" id="notificationBadge">3</span>
+                </button>
+                <div class="notification-dropdown" id="notificationDropdown">
+                    <div class="notification-header">
+                        <h3>Notificaciones</h3>
+                        <button class="mark-all-read">Marcar todas como leídas</button>
+                    </div>
+                    <div class="notification-list" id="notificationList"></div>
+                </div>
+            </div>
+            <div class="user-profile" id="userProfile">
+                <img src="foto_perfil.jpg" alt="Perfil" class="profile-img">
+                <span class="profile-name">Juan Díaz</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Desktop Sidebar (copiado del index) -->
+    <aside class="desktop-sidebar" id="desktopSidebar">
+        <div class="sidebar-header">
+            <div class="sidebar-logo">
+                <div class="logo-icon">E</div>
+                <span class="logo-text">EVA</span>
+            </div>
+        </div>
+        <nav class="sidebar-nav">
+            <div class="nav-item" data-page="dashboard">
+                <i class="fas fa-home"></i>
+                <span class="nav-text">Inicio</span>
+            </div>
+            <div class="nav-item active" data-page="units">
+                <i class="fas fa-book"></i>
+                <span class="nav-text">Mis unidades</span>
+                <i class="fas fa-chevron-down nav-arrow"></i>
+            </div>
+            <div class="nav-item" data-page="library">
+                <i class="fas fa-book-open"></i>
+                <span class="nav-text">Biblioteca</span>
+                <i class="fas fa-chevron-down nav-arrow"></i>
+            </div>
+            <div class="nav-item" data-page="publications">
+                <i class="fas fa-bullhorn"></i>
+                <span class="nav-text">Publicaciones</span>
+                <i class="fas fa-chevron-down nav-arrow"></i>
+            </div>
+            <div class="nav-item urgent" data-page="payments">
+                <i class="fas fa-building"></i>
+                <span class="nav-text">Pagos</span>
+                <i class="fas fa-chevron-down nav-arrow"></i>
+                <span class="notification-dot"></span>
+            </div>
+            <div class="nav-item" data-page="procedures">
+                <i class="fas fa-file-alt"></i>
+                <span class="nav-text">Trámites</span>
+                <i class="fas fa-chevron-down nav-arrow"></i>
+            </div>
+            <div class="nav-item" data-page="employability">
+                <i class="fas fa-briefcase"></i>
+                <span class="nav-text">Empleabilidad</span>
+                <i class="fas fa-chevron-down nav-arrow"></i>
+            </div>
+            <div class="nav-item" data-page="benefits">
+                <i class="fas fa-users"></i>
+                <span class="nav-text">Beneficios</span>
+                <i class="fas fa-chevron-down nav-arrow"></i>
+            </div>
+            <div class="nav-item" data-page="guide">
+                <i class="fas fa-compass"></i>
+                <span class="nav-text">Guía del estudiante</span>
+                <i class="fas fa-chevron-down nav-arrow"></i>
+            </div>
+            <div class="nav-item" data-page="surveys">
+                <i class="fas fa-clipboard-list"></i>
+                <span class="nav-text">Encuestas</span>
+                <span class="notification-dot"></span>
+            </div>
+        </nav>
+        <div class="sidebar-footer">
+            <button class="sidebar-collapse" id="sidebarCollapse" title="Colapsar sidebar">
+                <i class="fas fa-angles-left"></i>
+            </button>
+        </div>
+    </aside>
+
+    <!-- Mobile Sidebar Overlay -->
+    <div class="mobile-sidebar-overlay" id="mobileSidebarOverlay">
+        <div class="mobile-sidebar" id="mobileSidebar">
+            <div class="mobile-sidebar-header">
+                <div class="mobile-sidebar-logo">
+                    <div class="logo-icon">E</div>
+                    <span>EVA</span>
+                </div>
+                <button class="mobile-sidebar-close" id="mobileSidebarClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <nav class="mobile-sidebar-nav">
+                <div class="mobile-nav-item" data-page="dashboard">
+                    <i class="fas fa-home"></i>
+                    <span>Inicio</span>
+                </div>
+                <div class="mobile-nav-item active" data-page="units">
+                    <i class="fas fa-book"></i>
+                    <span>Mis unidades didácticas</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="mobile-nav-item" data-page="library">
+                    <i class="fas fa-book-open"></i>
+                    <span>Biblioteca</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+            </nav>
+        </div>
+    </div>
+
+    <main class="main-content" id="unitsMain">
+        <div class="page-header">
+            <h1>Mis Unidades Didácticas</h1>
+            <p>Explora, filtra y accede rápidamente a tus cursos.</p>
+        </div>
+
+        <section class="units-summary">
+            <div class="summary-card">
+                <div class="summary-value" id="sumTotal">0</div>
+                <div class="summary-label"><i class="fas fa-book"></i> Cursos inscritos</div>
+            </div>
+            <div class="summary-card">
+                <div class="summary-value" id="sumEnCurso">0</div>
+                <div class="summary-label"><i class="fas fa-play-circle"></i> En curso</div>
+            </div>
+            <div class="summary-card">
+                <div class="summary-value" id="sumPromedio">-</div>
+                <div class="summary-label"><i class="fas fa-chart-line"></i> Promedio</div>
+            </div>
+        </section>
+
+        <section class="units-controls">
+            <div class="filters">
+                <select id="filterPeriodo" class="filter-select">
+                    <option value="">Todos los periodos</option>
+                </select>
+                <select id="filterDia" class="filter-select">
+                    <option value="">Todos los días</option>
+                    <option value="Lunes">Lunes</option>
+                    <option value="Martes">Martes</option>
+                    <option value="Miércoles">Miércoles</option>
+                    <option value="Jueves">Jueves</option>
+                    <option value="Viernes">Viernes</option>
+                    <option value="Sábado">Sábado</option>
+                </select>
+                <select id="filterModalidad" class="filter-select">
+                    <option value="">Todas las modalidades</option>
+                    <option value="Presencial">Presencial</option>
+                    <option value="Virtual">Virtual</option>
+                    <option value="Híbrida">Híbrida</option>
+                </select>
+                <select id="filterTipo" class="filter-select">
+                    <option value="">Todos los tipos</option>
+                    <option value="Obligatorio">Obligatorio</option>
+                    <option value="Electivo">Electivo</option>
+                </select>
+                <select id="filterHorario" class="filter-select">
+                    <option value="">Todos los horarios</option>
+                    <option value="Mañana">Mañana</option>
+                    <option value="Tarde">Tarde</option>
+                    <option value="Noche">Noche</option>
+                </select>
+                <select id="filterDocente" class="filter-select">
+                    <option value="">Todos los docentes</option>
+                </select>
+            </div>
+            <div class="view-actions">
+                <button id="toggleCompact" class="btn btn-secondary" title="Vista compacta">
+                    <i class="fas fa-list"></i>
+                    <span class="hide-sm">Vista lista</span>
+                </button>
+                <button id="showSoloFavoritos" class="btn btn-secondary" title="Mostrar solo favoritos">
+                    <i class="fas fa-star"></i>
+                    <span class="hide-sm">Favoritos</span>
+                </button>
+            </div>
+        </section>
+
+        <div class="units-content">
+            <section id="unitsContainer" class="units-container">
+                <!-- Tarjetas renderizadas por JS -->
+            </section>
+
+            <aside class="units-aside">
+                <div class="weekly-calendar" id="weeklyCalendar">
+                    <div class="wc-header">
+                        <h3>Horario semanal</h3>
+                    </div>
+                    <div class="wc-grid" id="wcGrid"></div>
+                </div>
+                <div class="quick-links">
+                    <h4>Accesos rápidos</h4>
+                    <a href="#" class="quick-link"><i class="fas fa-inbox"></i> Mis mensajes</a>
+                    <a href="#" class="quick-link"><i class="fas fa-check-circle"></i> Mis evaluaciones</a>
+                    <a href="#" class="quick-link"><i class="fas fa-life-ring"></i> Soporte técnico</a>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <div class="modal-overlay" id="unitModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="unitModalTitle">Unidad</h2>
+                <button class="modal-close" id="unitModalClose">&times;</button>
+            </div>
+            <div class="modal-body" id="unitModalBody"></div>
+            <div class="modal-tabs" id="unitTabs">
+                <button class="btn btn-secondary" data-tab="materiales"><i class="fas fa-folder-open"></i> Materiales</button>
+                <button class="btn btn-secondary" data-tab="tareas"><i class="fas fa-list-check"></i> Tareas</button>
+                <button class="btn btn-secondary" data-tab="foros"><i class="fas fa-comments"></i> Foros</button>
+            </div>
+            <div class="modal-body" id="unitTabContent"></div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary modal-close" id="unitModalCancel">Cerrar</button>
+                <a class="btn btn-primary" id="unitOpenFull" target="_blank">Abrir curso</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/sidebar.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/mis-unidades.js"></script>
+</body>
+</html>
+
+

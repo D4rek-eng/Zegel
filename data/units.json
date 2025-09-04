@@ -1,0 +1,105 @@
+[
+  {
+    "id": 1,
+    "nombre": "Matemáticas Financieras",
+    "area": "Finanzas",
+    "areaColor": "#4A90E2",
+    "docente": "María Pérez",
+    "docenteFoto": "foto_perfil.jpg",
+    "tipo": "Obligatorio",
+    "modalidad": "Presencial",
+    "dia": "Lunes",
+    "horario": "08:00 - 10:00",
+    "progreso": 72,
+    "estado": "En curso",
+    "periodo": "2024-II",
+    "creditos": 3,
+    "nota": 15,
+    "proximaClase": "2025-09-06T08:00:00",
+    "etiquetas": ["Ciclo 1", "Aula B-203"],
+    "materiales": [
+      { "titulo": "Sílabo", "tipo": "PDF", "url": "#" },
+      { "titulo": "Guía de ejercicios 1", "tipo": "PDF", "url": "#" }
+    ],
+    "tareas": [
+      { "titulo": "Ejercicio 1", "vence": "2025-09-10", "estado": "Pendiente" },
+      { "titulo": "Ejercicio 2", "vence": "2025-09-15", "estado": "Pendiente" }
+    ],
+    "foros": [
+      { "titulo": "Dudas de la semana 1", "mensajes": 12 },
+      { "titulo": "Casos prácticos", "mensajes": 5 }
+    ]
+  },
+  {
+    "id": 2,
+    "nombre": "Marketing Digital",
+    "area": "Marketing",
+    "areaColor": "#7B68EE",
+    "docente": "Juan Castro",
+    "docenteFoto": "foto_perfil.jpg",
+    "tipo": "Obligatorio",
+    "modalidad": "Virtual",
+    "dia": "Miércoles",
+    "horario": "18:00 - 20:00",
+    "progreso": 45,
+    "estado": "En curso",
+    "periodo": "2024-II",
+    "creditos": 4,
+    "nota": 14,
+    "proximaClase": "2025-09-07T18:00:00",
+    "etiquetas": ["Proyecto", "SEO"],
+    "materiales": [
+      { "titulo": "Presentación SEO", "tipo": "PPT", "url": "#" }
+    ],
+    "tareas": [
+      { "titulo": "Brief de campaña", "vence": "2025-09-12", "estado": "En curso" }
+    ],
+    "foros": [
+      { "titulo": "Tendencias 2025", "mensajes": 20 }
+    ]
+  },
+  {
+    "id": 3,
+    "nombre": "Ética Profesional",
+    "area": "Formación",
+    "areaColor": "#4ECDC4",
+    "docente": "Ana Rivas",
+    "docenteFoto": "foto_perfil.jpg",
+    "tipo": "Electivo",
+    "modalidad": "Híbrida",
+    "dia": "Viernes",
+    "horario": "09:00 - 11:00",
+    "progreso": 100,
+    "estado": "Finalizado",
+    "periodo": "2024-I",
+    "creditos": 2,
+    "nota": 18,
+    "proximaClase": "2025-09-12T09:00:00",
+    "etiquetas": ["Humanidades"],
+    "materiales": [ { "titulo": "Código de ética", "tipo": "PDF", "url": "#" } ],
+    "tareas": [],
+    "foros": [ { "titulo": "Reflexiones", "mensajes": 8 } ]
+  },
+  {
+    "id": 4,
+    "nombre": "Gestión de Proyectos",
+    "area": "Gestión",
+    "areaColor": "#FF6B6B",
+    "docente": "Carlos Vega",
+    "docenteFoto": "foto_perfil.jpg",
+    "tipo": "Obligatorio",
+    "modalidad": "Presencial",
+    "dia": "Martes",
+    "horario": "14:00 - 16:00",
+    "progreso": 28,
+    "estado": "Pendiente",
+    "periodo": "2024-II",
+    "creditos": 3,
+    "nota": 0,
+    "proximaClase": "2025-09-09T14:00:00",
+    "etiquetas": ["PM", "Scrum"],
+    "materiales": [ { "titulo": "Scrum Guide", "tipo": "PDF", "url": "#" } ],
+    "tareas": [ { "titulo": "Backlog inicial", "vence": "2025-09-11", "estado": "Pendiente" } ],
+    "foros": []
+  }
+]
