@@ -142,7 +142,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 <div class="d-flex align-center" style="gap:8px">
                     <span class="state-chip ${estadoClass}">${u.estado}</span>
                     <button class="favorite-btn" title="Favorito">
-                        <i class="fas fa-star${u.favorite ? '' : '-o'}"></i>
+                        <i class="${u.favorite ? 'fas' : 'far'} fa-star"></i>
                     </button>
                 </div>
             </div>

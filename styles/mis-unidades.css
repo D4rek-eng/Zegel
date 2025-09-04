@@ -34,13 +34,13 @@
 
 .units-content {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 280px;
+  grid-template-columns: minmax(0, 1fr) 320px;
   gap: var(--spacing-lg);
   align-items: start;
 }
 
 /* Period groups */
-.units-period { margin-bottom: var(--spacing-xl); }
+.units-period { margin-bottom: var(--spacing-xl); grid-column: 1 / -1; }
 .units-period-header { margin: 0 0 var(--spacing-md) 0; padding-bottom: var(--spacing-sm); border-bottom: 1px solid var(--border-color); }
 .units-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: var(--spacing-lg); }
 @media (min-width: 1400px) { .units-grid { grid-template-columns: repeat(3, minmax(0,1fr)); } }
